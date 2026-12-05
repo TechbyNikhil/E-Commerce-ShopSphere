@@ -7,6 +7,7 @@ import Cart from "./pages/Cart";
 import Wishlist from "./pages/Wishlist";
 import ProductDetails from "./pages/ProductDetails";
 import Login from "./pages/Login";
+import Signup from "./pages/Signup";
 
 function Placeholder({ title }) {
   return (
@@ -39,6 +40,7 @@ function App() {
         <Route path="/wishlist" element={<Wishlist />} />
 
         <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
       </Routes>
     </BrowserRouter>
   );
